@@ -1,0 +1,6 @@
+﻿path: D:/OneDrive/OneDrive - baslerchina/D/mTestDemo/C#/test_AI/test_yolo/dataset_export
+train: images/train
+val: images/val
+names:
+  0: object
+  1: qipao
